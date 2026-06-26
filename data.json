@@ -1,0 +1,1216 @@
+{
+  "nodes": [
+    {
+      "id": "C001",
+      "label": "椰子",
+      "type": "热带经济作物",
+      "description": "棕榈科椰子属，海南四大经济作物之一，主要分布在文昌、琼海、万宁等市县。椰肉可食用榨油，椰水可饮用，椰壳可制工艺品，具有极高的经济价值。"
+    },
+    {
+      "id": "C002",
+      "label": "槟榔",
+      "type": "热带经济作物",
+      "description": "棕榈科槟榔属，海南四大经济作物之一，分布在琼海、万宁、陵水等市县。果实可药用，驱虫消积，是海南重要经济来源。"
+    },
+    {
+      "id": "C003",
+      "label": "橡胶树",
+      "type": "热带经济作物",
+      "description": "大戟科橡胶树属，原产巴西，海南是中国最大天然橡胶基地。儋州、白沙、琼中等地种植。乳胶可制橡胶制品。"
+    },
+    {
+      "id": "C004",
+      "label": "芒果",
+      "type": "热带水果",
+      "description": "漆树科杧果属，海南热带水果代表，主产三亚、陵水、昌江、东方。果实香甜多汁，富含维生素，被誉为热带果王。"
+    },
+    {
+      "id": "C005",
+      "label": "香蕉",
+      "type": "热带水果",
+      "description": "芭蕉科芭蕉属，澄迈、临高、乐东等地广泛种植。果实营养丰富，富含钾元素，是重要热带经济水果。"
+    },
+    {
+      "id": "C006",
+      "label": "菠萝",
+      "type": "热带水果",
+      "description": "凤梨科凤梨属，海南名果之一，主产万宁、琼海、文昌。果肉酸甜多汁，富含菠萝蛋白酶。"
+    },
+    {
+      "id": "C007",
+      "label": "荔枝",
+      "type": "热带水果",
+      "description": "无患子科荔枝属，海南珍果，主产海口、琼山、儋州。果肉晶莹剔透，甜而不腻，岭南佳果。"
+    },
+    {
+      "id": "C008",
+      "label": "龙眼",
+      "type": "热带水果",
+      "description": "无患子科龙眼属，与荔枝齐名。主产琼山、儋州、澄迈。果肉香甜，补益气血。"
+    },
+    {
+      "id": "C009",
+      "label": "火龙果",
+      "type": "热带水果",
+      "description": "仙人掌科量天尺属，原产中美洲，海南广泛种植。主产东方、乐东、陵水。分红白肉两种，富含花青素。"
+    },
+    {
+      "id": "C010",
+      "label": "木瓜",
+      "type": "热带水果",
+      "description": "番木瓜科番木瓜属，富含木瓜蛋白酶和维生素A。主产文昌、琼海等地，可鲜食或加工。"
+    },
+    {
+      "id": "C011",
+      "label": "百香果",
+      "type": "热带水果",
+      "description": "西番莲科西番莲属，果肉酸甜，香气浓郁。海南主产琼中、五指山、白沙等山区市县。"
+    },
+    {
+      "id": "C012",
+      "label": "番石榴",
+      "type": "热带水果",
+      "description": "桃金娘科番石榴属，又名芭乐。海南各地均有种植，富含维生素C，清脆香甜。"
+    },
+    {
+      "id": "C013",
+      "label": "菠萝蜜",
+      "type": "热带水果",
+      "description": "桑科波罗蜜属，果实巨大，果肉香甜，种子可煮食。主产琼海、万宁、陵水等地。"
+    },
+    {
+      "id": "C014",
+      "label": "红毛丹",
+      "type": "热带水果",
+      "description": "无患子科韶子属，原产东南亚。海南保亭、三亚有引种，果肉白色多汁，果皮有红色软刺。"
+    },
+    {
+      "id": "C015",
+      "label": "山竹",
+      "type": "热带水果",
+      "description": "藤黄科藤黄属，原产东南亚，被誉为果中皇后。海南保亭、三亚种植，果肉洁白清甜。"
+    },
+    {
+      "id": "C016",
+      "label": "榴莲",
+      "type": "热带水果",
+      "description": "木棉科榴莲属，原产东南亚，水果之王。海南保亭、三亚、陵水引种成功，果肉浓郁香甜。"
+    },
+    {
+      "id": "C017",
+      "label": "杨桃",
+      "type": "热带水果",
+      "description": "酢浆草科阳桃属，果实五棱形，清脆酸甜。海南各地均有种植。"
+    },
+    {
+      "id": "C018",
+      "label": "莲雾",
+      "type": "热带水果",
+      "description": "桃金娘科蒲桃属，海南特色水果。果实形似铃铛，清脆多汁。主产琼海、文昌、三亚。"
+    },
+    {
+      "id": "C019",
+      "label": "番荔枝",
+      "type": "热带水果",
+      "description": "番荔枝科番荔枝属，又名释迦。果肉香甜软糯。主产海南南部地区。"
+    },
+    {
+      "id": "C020",
+      "label": "黄皮",
+      "type": "热带水果",
+      "description": "芸香科黄皮属，传统小水果。酸甜可口，消食化痰。海南各地零星种植。"
+    },
+    {
+      "id": "C021",
+      "label": "人心果",
+      "type": "热带水果",
+      "description": "山榄科铁线子属，果肉柔软甘甜，形似人心。海南各地零星分布。"
+    },
+    {
+      "id": "C022",
+      "label": "咖啡",
+      "type": "热带经济作物",
+      "description": "茜草科咖啡属，海南是中国最早引种咖啡地区之一。主产澄迈福山、万宁兴隆，以中粒种为主。"
+    },
+    {
+      "id": "C023",
+      "label": "胡椒",
+      "type": "热带经济作物",
+      "description": "胡椒科胡椒属，重要香辛料。主产琼海、文昌、万宁。制黑胡椒或白胡椒。"
+    },
+    {
+      "id": "C024",
+      "label": "甘蔗",
+      "type": "热带经济作物",
+      "description": "禾本科甘蔗属，重要糖料作物。主产儋州、临高、昌江，茎秆含糖丰富。"
+    },
+    {
+      "id": "C025",
+      "label": "茶叶",
+      "type": "热带经济作物",
+      "description": "山茶科山茶属，五指山、白沙、琼中等地盛产热带茶。红茶、绿茶、苦丁茶品质优良。"
+    },
+    {
+      "id": "C026",
+      "label": "可可",
+      "type": "热带经济作物",
+      "description": "梧桐科可可属，原产南美洲。海南万宁、保亭有引种，种子可制巧克力。"
+    },
+    {
+      "id": "C027",
+      "label": "油棕",
+      "type": "热带经济作物",
+      "description": "棕榈科油棕属，重要油料作物。海南有引种，果肉榨取棕榈油。"
+    },
+    {
+      "id": "C028",
+      "label": "木薯",
+      "type": "热带经济作物",
+      "description": "大戟科木薯属，重要淀粉作物。海南各地种植，块根含淀粉丰富。"
+    },
+    {
+      "id": "C029",
+      "label": "诺丽果",
+      "type": "热带水果",
+      "description": "茜草科巴戟天属，海南特色果树。具有保健功效，主产万宁、陵水。"
+    },
+    {
+      "id": "C030",
+      "label": "西瓜",
+      "type": "热带水果",
+      "description": "葫芦科西瓜属，海南反季节西瓜全国闻名。主产文昌、万宁、陵水。"
+    },
+    {
+      "id": "C031",
+      "label": "益智",
+      "type": "热带药用作物",
+      "description": "姜科山姜属，海南道地药材。主产琼中、五指山、白沙，温脾止泻。"
+    },
+    {
+      "id": "C032",
+      "label": "砂仁",
+      "type": "热带药用作物",
+      "description": "姜科豆蔻属，海南道地南药。主产海南中部山区，化湿开胃。"
+    },
+    {
+      "id": "P001",
+      "label": "红蜘蛛",
+      "type": "虫害",
+      "description": "蛛形纲叶螨科，体微小呈红色，刺吸叶片汁液致失绿黄化。高温干旱季节严重。"
+    },
+    {
+      "id": "P002",
+      "label": "蚜虫",
+      "type": "虫害",
+      "description": "同翅目蚜科，群集嫩叶吸食汁液，排蜜露诱发煤烟病，可传播病毒。"
+    },
+    {
+      "id": "P003",
+      "label": "介壳虫",
+      "type": "虫害",
+      "description": "同翅目介壳虫总科，体表蜡质介壳保护，吸食枝干汁液，诱发煤烟病。"
+    },
+    {
+      "id": "P004",
+      "label": "蓟马",
+      "type": "虫害",
+      "description": "缨翅目蓟马科，锉吸式口器危害嫩叶花果，出现银灰色锈斑。"
+    },
+    {
+      "id": "P005",
+      "label": "潜叶蛾",
+      "type": "虫害",
+      "description": "鳞翅目潜蛾科，幼虫潜入叶表皮间取食叶肉形成虫道。"
+    },
+    {
+      "id": "P006",
+      "label": "果蝇",
+      "type": "虫害",
+      "description": "双翅目果蝇科，产卵于果皮下，幼虫蛀食致果腐。芒果、杨桃受害重。"
+    },
+    {
+      "id": "P007",
+      "label": "天牛",
+      "type": "虫害",
+      "description": "鞘翅目天牛科，幼虫蛀食树干木质部，树势衰弱可致全株枯死。"
+    },
+    {
+      "id": "P008",
+      "label": "象鼻虫",
+      "type": "虫害",
+      "description": "鞘翅目象甲科，头延伸成象鼻状，蛀食果实茎干。椰子、香蕉的重要害虫。"
+    },
+    {
+      "id": "P009",
+      "label": "叶蝉",
+      "type": "虫害",
+      "description": "同翅目叶蝉科，刺吸叶片汁液致失绿，部分种传播植原体病害。"
+    },
+    {
+      "id": "P010",
+      "label": "卷叶蛾",
+      "type": "虫害",
+      "description": "鳞翅目卷蛾科，幼虫吐丝卷叶成苞取食，影响光合作用。"
+    },
+    {
+      "id": "P011",
+      "label": "粉虱",
+      "type": "虫害",
+      "description": "同翅目粉虱科，成虫覆白蜡粉，群集叶背吸食汁液诱发煤烟病。"
+    },
+    {
+      "id": "P012",
+      "label": "钻心虫",
+      "type": "虫害",
+      "description": "鳞翅目螟蛾科，幼虫钻蛀茎干果穗，茎干易折。甘蔗、咖啡的重要害虫。"
+    },
+    {
+      "id": "P013",
+      "label": "椰心叶甲",
+      "type": "虫害",
+      "description": "鞘翅目铁甲科，棕榈科植物毁灭性害虫，取食心叶致枯死。海南重要外来入侵种。"
+    },
+    {
+      "id": "P014",
+      "label": "咖啡旋皮天牛",
+      "type": "虫害",
+      "description": "鞘翅目天牛科，幼虫螺旋蛀食咖啡树皮层下，破坏韧皮部。"
+    },
+    {
+      "id": "D001",
+      "label": "炭疽病",
+      "type": "病害",
+      "description": "炭疽菌属真菌引起，危害叶梢果，病斑褐色凹陷有轮纹小黑点。高温高湿严重。"
+    },
+    {
+      "id": "D002",
+      "label": "叶斑病",
+      "type": "病害",
+      "description": "多种真菌细菌引起，叶片出现各色斑点，严重时枯焦脱落。热带普遍发生。"
+    },
+    {
+      "id": "D003",
+      "label": "白粉病",
+      "type": "病害",
+      "description": "白粉菌科真菌，叶梢花器覆白粉状霉层，叶卷曲皱缩。温暖潮湿易发。"
+    },
+    {
+      "id": "D004",
+      "label": "霜霉病",
+      "type": "病害",
+      "description": "霜霉菌引起，叶不规则黄褐斑，叶背灰白霉层。阴雨多湿发病重。"
+    },
+    {
+      "id": "D005",
+      "label": "锈病",
+      "type": "病害",
+      "description": "锈菌目真菌，受害部产生铁锈色粉状孢子堆，致落叶枝枯。咖啡锈病为重要病害。"
+    },
+    {
+      "id": "D006",
+      "label": "枯萎病",
+      "type": "病害",
+      "description": "尖孢镰刀菌等土传病原，侵入维管束致萎蔫枯死。香蕉枯萎病为检疫性病害。"
+    },
+    {
+      "id": "D007",
+      "label": "疫病",
+      "type": "病害",
+      "description": "疫霉菌引起，水渍状褐斑扩展腐烂。高温多雨季节流行，防治困难。"
+    },
+    {
+      "id": "D008",
+      "label": "煤烟病",
+      "type": "病害",
+      "description": "煤炱科真菌，叶表覆黑煤烟状霉层。以昆虫蜜露为营养，伴随蚜虫介壳虫发生。"
+    },
+    {
+      "id": "D009",
+      "label": "病毒病",
+      "type": "病害",
+      "description": "多种植物病毒引起，花叶黄化矮缩畸形。蚜虫叶蝉传播，防治难。"
+    },
+    {
+      "id": "D010",
+      "label": "根腐病",
+      "type": "病害",
+      "description": "多种土传真菌引起，根褐变腐烂，叶片黄化萎蔫，严重时整株死亡。"
+    },
+    {
+      "id": "D011",
+      "label": "软腐病",
+      "type": "病害",
+      "description": "欧文氏杆菌或根霉菌引起，组织水渍状软腐恶臭。阴湿条件蔓延快。"
+    },
+    {
+      "id": "D012",
+      "label": "溃疡病",
+      "type": "病害",
+      "description": "细菌或真菌引起枝干皮层纵裂下陷。严重时环绕枝干致枯死。"
+    },
+    {
+      "id": "D013",
+      "label": "丛枝病",
+      "type": "病害",
+      "description": "植原体引起，大量纤细丛生侧枝如扫帚，叶蝉传播。龙眼鬼帚病为典型。"
+    },
+    {
+      "id": "D014",
+      "label": "细菌性角斑病",
+      "type": "病害",
+      "description": "黄单胞杆菌引起，叶面水渍状多角形斑，后期穿孔。台风暴雨后流行。"
+    },
+    {
+      "id": "C033",
+      "label": "巴戟天",
+      "type": "热带药用作物",
+      "description": "茜草科巴戟天属，海南道地药材，主产琼中、五指山、万宁。肉质根补肾壮阳、强筋骨、祛风湿，为四大南药之一。"
+    },
+    {
+      "id": "C034",
+      "label": "广藿香",
+      "type": "热带药用作物",
+      "description": "唇形科刺蕊草属，海南特色南药，主产万宁、琼海。全草芳香化湿、和胃止呕，是藿香正气水的主要原料。"
+    },
+    {
+      "id": "C035",
+      "label": "沉香",
+      "type": "热带药用作物",
+      "description": "瑞香科沉香属，海南沉香品质冠绝天下。主产儋州、琼中、乐东。含树脂心材可行气止痛、温中止呕，为名贵中药材。"
+    },
+    {
+      "id": "C036",
+      "label": "艾纳香",
+      "type": "热带药用作物",
+      "description": "菊科艾纳香属，海南特产药用植物。叶片可提取天然冰片（龙脑），具开窍醒神、清热止痛之功效。"
+    },
+    {
+      "id": "C037",
+      "label": "金线莲",
+      "type": "热带药用作物",
+      "description": "兰科开唇兰属，珍稀药用植物。海南中部山区有人工种植。全草清热凉血、祛风利湿，被誉为药王。"
+    }
+  ],
+  "edges": [
+    {
+      "source": "C001",
+      "target": "P013",
+      "relation": "遭受"
+    },
+    {
+      "source": "C001",
+      "target": "P008",
+      "relation": "遭受"
+    },
+    {
+      "source": "C001",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C001",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C001",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C001",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C002",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C002",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C002",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C002",
+      "target": "P013",
+      "relation": "遭受"
+    },
+    {
+      "source": "C002",
+      "target": "P008",
+      "relation": "遭受"
+    },
+    {
+      "source": "C002",
+      "target": "D007",
+      "relation": "患有"
+    },
+    {
+      "source": "C003",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C003",
+      "target": "D003",
+      "relation": "患有"
+    },
+    {
+      "source": "C003",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C003",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C003",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C004",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C004",
+      "target": "D003",
+      "relation": "患有"
+    },
+    {
+      "source": "C004",
+      "target": "D014",
+      "relation": "患有"
+    },
+    {
+      "source": "C004",
+      "target": "D008",
+      "relation": "患有"
+    },
+    {
+      "source": "C004",
+      "target": "P006",
+      "relation": "遭受"
+    },
+    {
+      "source": "C004",
+      "target": "P004",
+      "relation": "遭受"
+    },
+    {
+      "source": "C004",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C004",
+      "target": "P001",
+      "relation": "遭受"
+    },
+    {
+      "source": "C004",
+      "target": "D012",
+      "relation": "患有"
+    },
+    {
+      "source": "C005",
+      "target": "D006",
+      "relation": "患有"
+    },
+    {
+      "source": "C005",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C005",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C005",
+      "target": "D009",
+      "relation": "患有"
+    },
+    {
+      "source": "C005",
+      "target": "P008",
+      "relation": "遭受"
+    },
+    {
+      "source": "C005",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C006",
+      "target": "D007",
+      "relation": "患有"
+    },
+    {
+      "source": "C006",
+      "target": "D011",
+      "relation": "患有"
+    },
+    {
+      "source": "C006",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C006",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C007",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C007",
+      "target": "D004",
+      "relation": "患有"
+    },
+    {
+      "source": "C007",
+      "target": "P006",
+      "relation": "遭受"
+    },
+    {
+      "source": "C007",
+      "target": "P010",
+      "relation": "遭受"
+    },
+    {
+      "source": "C007",
+      "target": "P001",
+      "relation": "遭受"
+    },
+    {
+      "source": "C007",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C007",
+      "target": "P005",
+      "relation": "遭受"
+    },
+    {
+      "source": "C008",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C008",
+      "target": "D013",
+      "relation": "患有"
+    },
+    {
+      "source": "C008",
+      "target": "P010",
+      "relation": "遭受"
+    },
+    {
+      "source": "C008",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C008",
+      "target": "P009",
+      "relation": "遭受"
+    },
+    {
+      "source": "C009",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C009",
+      "target": "D012",
+      "relation": "患有"
+    },
+    {
+      "source": "C009",
+      "target": "D011",
+      "relation": "患有"
+    },
+    {
+      "source": "C009",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C009",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C009",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C010",
+      "target": "D009",
+      "relation": "患有"
+    },
+    {
+      "source": "C010",
+      "target": "D003",
+      "relation": "患有"
+    },
+    {
+      "source": "C010",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C010",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C010",
+      "target": "P001",
+      "relation": "遭受"
+    },
+    {
+      "source": "C011",
+      "target": "D009",
+      "relation": "患有"
+    },
+    {
+      "source": "C011",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C011",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C011",
+      "target": "P004",
+      "relation": "遭受"
+    },
+    {
+      "source": "C011",
+      "target": "P001",
+      "relation": "遭受"
+    },
+    {
+      "source": "C012",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C012",
+      "target": "D012",
+      "relation": "患有"
+    },
+    {
+      "source": "C012",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C012",
+      "target": "P006",
+      "relation": "遭受"
+    },
+    {
+      "source": "C012",
+      "target": "D008",
+      "relation": "患有"
+    },
+    {
+      "source": "C013",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C013",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C013",
+      "target": "P007",
+      "relation": "遭受"
+    },
+    {
+      "source": "C013",
+      "target": "P008",
+      "relation": "遭受"
+    },
+    {
+      "source": "C013",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C014",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C014",
+      "target": "D003",
+      "relation": "患有"
+    },
+    {
+      "source": "C014",
+      "target": "P006",
+      "relation": "遭受"
+    },
+    {
+      "source": "C015",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C015",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C015",
+      "target": "P007",
+      "relation": "遭受"
+    },
+    {
+      "source": "C016",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C016",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C016",
+      "target": "P007",
+      "relation": "遭受"
+    },
+    {
+      "source": "C016",
+      "target": "D007",
+      "relation": "患有"
+    },
+    {
+      "source": "C017",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C017",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C017",
+      "target": "P006",
+      "relation": "遭受"
+    },
+    {
+      "source": "C017",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C018",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C018",
+      "target": "D007",
+      "relation": "患有"
+    },
+    {
+      "source": "C018",
+      "target": "P006",
+      "relation": "遭受"
+    },
+    {
+      "source": "C018",
+      "target": "P004",
+      "relation": "遭受"
+    },
+    {
+      "source": "C018",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C019",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C019",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C019",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C020",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C020",
+      "target": "D008",
+      "relation": "患有"
+    },
+    {
+      "source": "C020",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C021",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C021",
+      "target": "D008",
+      "relation": "患有"
+    },
+    {
+      "source": "C021",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C022",
+      "target": "D005",
+      "relation": "患有"
+    },
+    {
+      "source": "C022",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C022",
+      "target": "P014",
+      "relation": "遭受"
+    },
+    {
+      "source": "C022",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C022",
+      "target": "P012",
+      "relation": "遭受"
+    },
+    {
+      "source": "C022",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C023",
+      "target": "D007",
+      "relation": "患有"
+    },
+    {
+      "source": "C023",
+      "target": "D014",
+      "relation": "患有"
+    },
+    {
+      "source": "C023",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C023",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C023",
+      "target": "D012",
+      "relation": "患有"
+    },
+    {
+      "source": "C024",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C024",
+      "target": "D005",
+      "relation": "患有"
+    },
+    {
+      "source": "C024",
+      "target": "P012",
+      "relation": "遭受"
+    },
+    {
+      "source": "C024",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C025",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C025",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C025",
+      "target": "P010",
+      "relation": "遭受"
+    },
+    {
+      "source": "C025",
+      "target": "P001",
+      "relation": "遭受"
+    },
+    {
+      "source": "C026",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C026",
+      "target": "D007",
+      "relation": "患有"
+    },
+    {
+      "source": "C026",
+      "target": "P007",
+      "relation": "遭受"
+    },
+    {
+      "source": "C026",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C027",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C027",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C027",
+      "target": "P013",
+      "relation": "遭受"
+    },
+    {
+      "source": "C027",
+      "target": "P008",
+      "relation": "遭受"
+    },
+    {
+      "source": "C028",
+      "target": "D009",
+      "relation": "患有"
+    },
+    {
+      "source": "C028",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C028",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C028",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C029",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C029",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C029",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C030",
+      "target": "D006",
+      "relation": "患有"
+    },
+    {
+      "source": "C030",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C030",
+      "target": "D007",
+      "relation": "患有"
+    },
+    {
+      "source": "C030",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C030",
+      "target": "P001",
+      "relation": "遭受"
+    },
+    {
+      "source": "C031",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C031",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C031",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C032",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C032",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C032",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C033",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C033",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C033",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C033",
+      "target": "P003",
+      "relation": "遭受"
+    },
+    {
+      "source": "C034",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C034",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C034",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C034",
+      "target": "P001",
+      "relation": "遭受"
+    },
+    {
+      "source": "C035",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C035",
+      "target": "D001",
+      "relation": "患有"
+    },
+    {
+      "source": "C035",
+      "target": "P007",
+      "relation": "遭受"
+    },
+    {
+      "source": "C036",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C036",
+      "target": "D002",
+      "relation": "患有"
+    },
+    {
+      "source": "C036",
+      "target": "P002",
+      "relation": "遭受"
+    },
+    {
+      "source": "C037",
+      "target": "D010",
+      "relation": "患有"
+    },
+    {
+      "source": "C037",
+      "target": "D011",
+      "relation": "患有"
+    },
+    {
+      "source": "C037",
+      "target": "D002",
+      "relation": "患有"
+    }
+  ]
+}
