@@ -1,0 +1,17 @@
+﻿# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Runtime data
+user_data.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Agent files
+.agents/
